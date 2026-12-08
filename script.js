@@ -869,3 +869,13 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
+document.addEventListener("DOMContentLoaded", function () {
+  var imgs = document.querySelectorAll("img");
+  var i = 0;
+  while (i < imgs.length) {
+    imgs[i].addEventListener("error", function () {
+      this.style.display = "none";
+    });
+    i++;
+  }
+});
