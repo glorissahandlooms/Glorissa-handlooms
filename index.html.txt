@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GLORISSA – Truly Odisha | Handlooms, Textiles and Handicrafts, Bhubaneswar</title>
+<meta name="description" content="Glorissa, Truly Odisha: authentic Odisha handloom sarees, textiles and handicrafts from a boutique in Saheed Nagar, Bhubaneswar, with a guide to Odisha's weaving heritage.">
+</head>
+<body id="top">
+
+<!-- ============ 1. HEADER AND NAVIGATION ============ -->
+<header id="site-header" class="site-header">
+  <div class="brand" id="brand">
+    <a href="#home" class="brand-name">GLORISSA</a>
+    <span class="brand-tagline">Truly Odisha</span>
+  </div>
+  <button id="nav-toggle" class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false">Menu</button>
+  <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+    <ul class="nav-list">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#collections">Collections</a></li>
+      <li><a href="#heritage">Odisha Heritage</a></li>
+      <li><a href="#craftsmanship">Craftsmanship</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#global-reach">Global Reach</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <button id="inquiry-bag-btn" class="inquiry-bag-btn" type="button" aria-controls="inquiry-drawer">
+    Inquiry bag <span id="inquiry-count" class="inquiry-count" aria-live="polite">0</span>
+  </button>
+</header>
+
+<main id="main">
+
+<!-- ============ 2. HERO ============ -->
+<section id="home" class="hero section-pattern-sambalpuri" aria-labelledby="hero-title">
+  <figure class="hero-media">
+    <img src="images/hero-handloom.jpg" alt="Handwoven Odisha handloom textile with bold ikat borders, photographed in warm light" class="hero-img">
+    <figcaption class="visually-hidden">Hero photograph: Odisha handloom textile</figcaption>
+  </figure>
+  <div class="hero-content">
+    <p class="hero-kicker">GLORISSA – Truly Odisha</p>
+    <h1 id="hero-title">Threads of Tradition. Stories Woven Through Generations.</h1>
+    <p class="hero-text">Discover the extraordinary textile heritage of Odisha, where centuries-old weaving traditions, intricate patterns and the hands of skilled artisans come together to create timeless expressions of culture.</p>
+    <div class="hero-actions">
+      <a href="#collections" class="btn btn-primary">Explore Collections</a>
+      <a href="#heritage" class="btn btn-secondary">Discover Odisha's Heritage</a>
+      <a href="#inquiry" class="btn btn-gold">Book an Enquiry</a>
+    </div>
+  </div>
+  <div class="border-band border-bomkai" aria-hidden="true"></div>
+</section>
+
+<!-- ============ 3. ABOUT ============ -->
+<section id="about" class="about section-indigo" aria-labelledby="about-title">
+  <div class="section-inner">
+    <h2 id="about-title">About Glorissa</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>Glorissa is a handloom, textile and traditional handicraft brand rooted in Odisha. It has operated for over five years, with business listings and roots associated with Cuttack and Bhubaneswar.</p>
+        <p>The brand sources from local weaving clusters and works with artisans, including state-award-winning craftspeople. It offers authentic handloom products, including Handloom Mark-certified pieces.</p>
+        <p>Glorissa is more than a retail boutique. It aims to preserve and showcase Odisha's heritage, weaving traditions and multi-generational artisan stories, and to bring handloom into contemporary wardrobes: everyday office wear, corporate collections, festive collections and wedding wear.</p>
+        <p>Visit the boutique at Saheed Nagar, Bhubaneswar, to see the fabrics in person, or <a href="#inquiry">send an enquiry</a> for shipping across India, wholesale supply or export.</p>
+        <p class="editable-note" data-editable="true">[Editable: add founder or team introduction here once confirmed by the business.]</p>
+      </div>
+      <div class="about-mosaic">
+        <figure class="mosaic-item mosaic-large"><img src="images/glorissa-storefront.jpg" alt="Glorissa boutique exterior on Saheed Nagar, Bhubaneswar"><figcaption>The Glorissa boutique, Saheed Nagar</figcaption></figure>
+        <figure class="mosaic-item"><img src="images/glorissa-interior.jpg" alt="Interior of the Glorissa boutique with sarees displayed on shelves"><figcaption>Inside the boutique</figcaption></figure>
+        <figure class="mosaic-item"><img src="images/glorissa-displays.jpg" alt="Product display of folded handloom sarees at Glorissa"><figcaption>Product displays</figcaption></figure>
+        <figure class="mosaic-item"><img src="images/glorissa-collection.jpg" alt="A Glorissa handloom saree collection laid out by colour"><figcaption>Handloom collections</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. COLLECTIONS ============ -->
+<section id="collections" class="collections section-maroon" aria-labelledby="collections-title">
+  <div class="section-inner">
+    <h2 id="collections-title">Collections</h2>
+    <p class="section-intro">Browse by textile family. Prices and stock are not listed online; add pieces to your inquiry bag and we will reply with details.</p>
+
+    <div class="collection-controls" id="collection-controls">
+      <label for="collection-search">Search collections</label>
+      <input type="search" id="collection-search" name="collection-search" placeholder="Search by weave, fibre or product">
+      <div id="collection-filters" class="filter-group" role="group" aria-label="Filter collections by category">
+        <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="heritage">Odisha Heritage Weaves</button>
+        <button type="button" class="filter-btn" data-filter="silk">Silk Sarees</button>
+        <button type="button" class="filter-btn" data-filter="cotton">Cotton Sarees</button>
+        <button type="button" class="filter-btn" data-filter="pattachitra">Pattachitra</button>
+        <button type="button" class="filter-btn" data-filter="fabrics">Fabrics and Dupattas</button>
+        <button type="button" class="filter-btn" data-filter="mens">Men's Ethnic Wear</button>
+        <button type="button" class="filter-btn" data-filter="suits">Suit Sets and Dress Materials</button>
+        <button type="button" class="filter-btn" data-filter="handicrafts">Handicrafts</button>
+      </div>
+      <fieldset id="price-filter" class="price-filter" disabled>
+        <legend>Price range (structure only; no prices are published yet)</legend>
+        <label for="price-min">Minimum</label><input type="number" id="price-min" name="price-min" min="0" placeholder="Not set">
+        <label for="price-max">Maximum</label><input type="number" id="price-max" name="price-max" min="0" placeholder="Not set">
+      </fieldset>
+    </div>
+
+    <div id="collection-grid" class="collection-grid">
+      <article class="collection-card" data-category="heritage" data-name="Sambalpuri Ikat Bandha sarees" data-textile="Cotton and silk ikat">
+        <figure><img src="images/collection-sambalpuri-sarees.jpg" alt="Sambalpuri ikat saree with Shankha and Chakra motifs in red and indigo"></figure>
+        <h3>Sambalpuri Ikat / Bandha</h3>
+        <p>Tie-dyed yarn woven into sarees with softly blurred, rhythmic patterns in cotton and silk.</p>
+        <p class="card-category">Textile category: Odisha heritage weave</p>
+        <button type="button" class="btn-add-inquiry" data-product-id="sambalpuri-ikat">Add to inquiry</button>
+        <button type="button" class="btn-remove-inquiry" data-product-id="sambalpuri-ikat" hidden>Remove from inquiry</button>
+      </article>
+      <article class="collection-card" data-category="heritage" data-name="Bomkai Sonepuri sarees" data-textile="Cotton and silk extra-weft">
+        <figure><img src="images/collection-bomkai-sarees.jpg" alt="Bomkai saree with woven border motifs"></figure>
+        <h3>Bomkai / Sonepuri</h3>
+        <p>Sarees with woven extra-weft motifs and decorative borders.</p>
+        <p class="card-category">Textile category: Odisha heritage weave</p>
+        <button type="button" class="btn-add-inquiry" data-product-id="bomkai-sonepuri">Add to inquiry</button>
+        <button type="button" class="btn-remove-inquiry" data-product-id="bomkai-sonepuri" hidden>Remove from inquiry</button>
+      </article>
+      <article class="collection-card" data-category="heritage" data-name="Khandua and Pasapalli sarees" data-textile="Silk and cotton">
+        <figure><img src="images/collection-khandua-pasapalli.jpg" alt="Khandua and Pasapalli sarees displayed together"></figure>
+        <h3>Khandua and Pasapalli</h3>
+        <p>Silk ikat Khandua and the checkerboard Pasapalli, two of Odisha's best-known patterns.</p>
+        <p class="card-category">Textile category: Odisha heritage weave</p>
+        <button type="button" class="btn-add-inquiry" data-product-id="khandua-pasapalli">Add to inquiry</button>
+        <button type="button" class="btn-remove-inquiry" data-product-id="khandua-pasapalli" hidden>Remove from inquiry</button>
+      </article>
+      <article class="collection-card" data-category="silk" data-name="Pure silk and Tussar silk sarees" data-textile="Pure silk, Tussar silk">
+        <figure><img src="images/collection-silk.jpg" alt="Pure silk and Tussar silk sarees in rich jewel colours"></figure>
+        <h3>Silk Sarees</h3>
+        <p>Pure silk and Tussar silk sarees for weddings, festivals and special occasions.</p>
+        <p class="card-category">Textile category: Silk</p>
+        <button type="button" class="btn-add-inquiry" data-product-id="silk-sarees">Add to inquiry</button>
+        <button type="button" class="btn-remove-inquiry" data-product-id="silk-sarees" hidden>Remove from inquiry</button>
+      </article>
+      <article class="collection-card" data-category="cotton" data-name="Khadi Mul cotton Cotton Tissue Bapta sarees" data-textile="Khadi, Mul cotton, Cotton Tissue Bapta">
+        <figure><img src="images/collection-cotton.jpg" alt="Handloom cotton sarees in khadi, mul cotton and Bapta weaves"></figure>
+        <h3>Cotton Sarees</h3>
+        <p>Khadi cotton, Mul cotton and Cotton Tissue Bapta for everyday, office and corporate wear.</p>
+        <p class="card-category">Textile category: Cotton</p>
+        <button type="button" class="btn-add-inquiry" data-product-id="cotton-sarees">Add to inquiry</button>
+        <button type="button" class="btn-remove-inquiry" data-product-id="cotton-sarees" hidden>Remove from inquiry</button>
+      </article>
+      <article class="collection-card" data-category="pattachitra" data-name="Pattachitra hand-painted sarees Boita Jhoti Chita" data-textile="Hand-painted silk">
+        <figure><img src="images/collection-pattachitra-sarees.jpg" alt="Hand-painted Pattachitra saree with Boita and Jhoti Chita motifs"></figure>
+        <h3>Pattachitra Collections</h3>
+        <p>Hand-painted sarees carrying Boita and Jhoti Chita motifs.</p>
+        <p class="card-category">Textile category: Hand-painted textile</p>
+        <button type="button" class="btn-add-inquiry" data-product-id="pattachitra-sarees">Add to inquiry</button>
+        <button type="button" class="btn-remove-inquiry" data-product-id="pattachitra-sarees" hidden>Remove from inquiry</button>
+      </article>
+      <article class="collection-card" data-category="fabrics" data-name="Handloom fabrics dupattas Chanderi Maheshwari hand-block prints Indiloom" data-textile="Handloom fabrics">
+        <figure><img src="images/collection-fabrics-dupattas.jpg" alt="Handloom fabrics and dupattas including Chanderi and block prints"></figure>
+        <h3>Fabrics and Dupattas</h3>
+        <p>Handloom fabrics and dupattas, with Chanderi, Maheshwari, hand-block prints and designer collaborations such as Indiloom.</p>
+        <p class="card-category">Textile category: Fabrics</p>
+        <button type="button" class="btn-add-inquiry" data-product-id="fabrics-dupattas">Add to inquiry</button>
+        <button type="button" class="btn-remove-inquiry" data-product-id="fabrics-dupattas" hidden>Remove from inquiry</button>
+      </article>
+      <article class="collection-card" data-category="mens" data-name="Men's ethnic wear Pasapalli Nehru jackets" data-textile="Handloom menswear">
+        <figure><img src="images/collection-mens-wear.jpg" alt="Pasapalli Nehru jacket and men's ethnic wear in handloom fabric"></figure>
+        <h3>Men's Ethnic Wear</h3>
+        <p>Handloom menswear, including Pasapalli Nehru jackets.</p>
+        <p class="card-category">Textile category: Menswear</p>
+        <button type="button" class="btn-add-inquiry" data-product-id="mens-wear">Add to inquiry</button>
+        <button type="button" class="btn-remove-inquiry" data-product-id="mens-wear" hidden>Remove from inquiry</button>
+      </article>
+      <article class="collection-card" data-category="suits" data-name="Unstitched suit sets dress materials" data-textile="Handloom dress materials">
+        <figure><img src="images/collection-suit-sets.jpg" alt="Unstitched handloom suit sets and dress materials"></figure>
+        <h3>Suit Sets and Dress Materials</h3>
+        <p>Unstitched suit sets and dress materials to be tailored to your measurements.</p>
+        <p class="card-category">Textile category: Dress materials</p>
+        <button type="button" class="btn-add-inquiry" data-product-id="suit-sets">Add to inquiry</button>
+        <button type="button" class="btn-remove-inquiry" data-product-id="suit-sets" hidden>Remove from inquiry</button>
+      </article>
+      <article class="collection-card" data-category="handicrafts" data-name="Traditional handicrafts" data-textile="Handicrafts (not handloom)">
+        <figure><img src="images/collection-handicrafts.jpg" alt="Traditional Odisha handicrafts available at Glorissa"></figure>
+        <h3>Handicrafts</h3>
+        <p>Traditional Odisha handicrafts. These are crafts, not handloom textiles.</p>
+        <p class="card-category">Category: Handicraft</p>
+        <button type="button" class="btn-add-inquiry" data-product-id="handicrafts">Add to inquiry</button>
+        <button type="button" class="btn-remove-inquiry" data-product-id="handicrafts" hidden>Remove from inquiry</button>
+      </article>
+    </div>
+    <p id="collection-empty" class="empty-state" hidden>No collections match your search. Clear the search or choose another category.</p>
+  </div>
+</section>
+
+<!-- ============ 5. HERITAGE ============ -->
+<section id="heritage" class="heritage section-ivory" aria-labelledby="heritage-title">
+  <div class="section-inner">
+    <h2 id="heritage-title">The Heritage of Odisha Handlooms</h2>
+    <p class="section-intro">Handloom weaving in Odisha is a living tradition tied to temples, festivals, family occupations and regional identity. Dates and claims below are kept general; items marked [verify] must be checked against the sources listed at the end before final submission.</p>
+
+    <article id="heritage-history" class="heritage-block">
+      <h3>History and cultural evolution</h3>
+      <p>Odisha's textile traditions developed over many centuries, shaped by local cotton, silk and Tussar production, trade routes, and the patronage of temples and royal courts. Weaving in the state is closely associated with the Jagannath temple tradition at Puri, where particular cloths are made for ritual use. Specific dates for the origin of individual weaves are debated, so this website avoids exact years unless a source is cited [verify before adding dates].</p>
+    </article>
+    <article id="heritage-communities" class="heritage-block">
+      <h3>Weaving communities</h3>
+      <p>Handloom weaving in Odisha is traditionally carried out by hereditary weaver communities, whose skills pass between generations within families. Community names differ by region, and the main ones for each weave are given in the textile chapters below [verify each against Boyanika and state handloom department material].</p>
+    </article>
+    <article id="heritage-ritual" class="heritage-block">
+      <h3>Textiles, rituals and festivals</h3>
+      <p>Cloth in Odisha is not only clothing. Certain textiles are woven for temple deities, and sarees mark weddings, festivals and family occasions. Motifs such as the Shankha (conch) and Chakra (wheel) carry religious and cultural meaning.</p>
+    </article>
+    <article id="heritage-economy" class="heritage-block">
+      <h3>Economy and livelihoods</h3>
+      <p>Handloom is a major source of rural and semi-urban livelihood in Odisha. Official figures on weavers and looms change with each handloom census, so any number added here must be taken from the latest Ministry of Textiles or Odisha Government release, with its year [verify].</p>
+    </article>
+    <article id="heritage-preservation" class="heritage-block">
+      <h3>Preserving the craft</h3>
+      <p>Preservation depends on fair incomes for weavers, new buyers for traditional cloth, certification such as the Handloom Mark, and legal protection such as Geographical Indications. Buying authentic handloom directly supports this.</p>
+    </article>
+
+    <div id="heritage-timeline" class="timeline" aria-label="Timeline of Odisha textile heritage">
+      <h3>Timeline</h3>
+      <ol class="timeline-list">
+        <li class="timeline-item"><h4>Early weaving traditions</h4><p>Cotton and silk weaving develops in different regions of present-day Odisha. [Add dated evidence from a cited source.]</p></li>
+        <li class="timeline-item"><h4>Temple and court patronage</h4><p>Temples, especially the Jagannath temple at Puri, and regional courts support specialist weavers. [verify period]</p></li>
+        <li class="timeline-item"><h4>Colonial and trade period</h4><p>Handloom cloth meets new markets and new competition from mill cloth. [verify details]</p></li>
+        <li class="timeline-item"><h4>Post-independence institutions</h4><p>Cooperatives and state agencies are set up to support weavers. [verify names and years]</p></li>
+        <li class="timeline-item"><h4>GI recognition and certification</h4><p>Several Odisha textiles receive Geographical Indication registration, and the Handloom Mark is introduced. [verify years in the GI Registry]</p></li>
+      </ol>
+    </div>
+
+    <div id="heritage-regions" class="regions">
+      <h3>Textile-producing regions</h3>
+      <figure class="region-map"><img src="images/odisha-weaving-regions-map.jpg" alt="Map of Odisha marking the main handloom weaving clusters"><figcaption>Odisha's weaving clusters. [Replace with a licensed or self-drawn map.]</figcaption></figure>
+      <ul class="region-list">
+        <li><strong>Western Odisha</strong> (Sambalpur, Bargarh, Subarnapur, Bolangir area): Sambalpuri ikat, Pasapalli, Sonepur Bomkai.</li>
+        <li><strong>Coastal and central Odisha</strong> (Cuttack and Puri districts): Khandua and the Nuapatna and Maniabandha clusters.</li>
+        <li><strong>Southern Odisha</strong> (Ganjam, Koraput): Berhampuri Patta, Gopalpur Tussar, Bomkai at Ganjam, Kotpad.</li>
+        <li><strong>Other clusters</strong>: see the encyclopedia for Dhalapathar, Habaspuri and Dongria textiles. [verify exact locations]</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. TEXTILE ENCYCLOPEDIA ============ -->
+<section id="weaves" class="weaves section-turmeric" aria-labelledby="weaves-title">
+  <div class="section-inner">
+    <h2 id="weaves-title">The Weaves of Odisha: A Textile Encyclopedia</h2>
+    <p class="section-intro">Many Odisha names describe a pattern, a place or a community rather than a separate loom technology. For example, Sambalpuri, Khandua and Berhampuri Patta are all associated with ikat tie-dyeing, but differ in region, fibre, motif and use. Each chapter below follows the same plan.</p>
+
+    <nav id="weaves-index" class="weaves-index" aria-label="Textile chapters">
+      <ul>
+        <li><a href="#weave-sambalpuri">Sambalpuri Bandha / Ikat</a></li>
+        <li><a href="#weave-pasapalli">Pasapalli</a></li>
+        <li><a href="#weave-bomkai">Bomkai / Sonepuri</a></li>
+        <li><a href="#weave-khandua">Khandua</a></li>
+        <li><a href="#weave-kotpad">Kotpad</a></li>
+        <li><a href="#weave-berhampuri">Berhampuri Patta</a></li>
+        <li><a href="#weave-gopalpur">Gopalpur Tussar</a></li>
+        <li><a href="#weave-nuapatna">Nuapatna</a></li>
+        <li><a href="#weave-maniabandha">Maniabandha</a></li>
+        <li><a href="#weave-dhalapathar">Dhalapathar</a></li>
+        <li><a href="#weave-habaspuri">Habaspuri</a></li>
+        <li><a href="#weave-dongria">Dongria textiles</a></li>
+        <li><a href="#weave-other">Other regional weaves</a></li>
+      </ul>
+    </nav>
+
+    <div id="palette-switcher" class="palette-switcher" role="group" aria-label="Textile colour and motif palette">
+      <p>Preview palette</p>
+      <button type="button" class="palette-btn is-active" data-palette="sambalpuri">Sambalpuri red and indigo</button>
+      <button type="button" class="palette-btn" data-palette="khandua">Khandua gold and maroon</button>
+      <button type="button" class="palette-btn" data-palette="kotpad">Kotpad earth tones</button>
+      <button type="button" class="palette-btn" data-palette="tussar">Tussar natural</button>
+    </div>
+
+    <!-- CHAPTER 1 -->
+    <article id="weave-sambalpuri" class="weave-chapter" data-palette="sambalpuri">
+      <h3>Sambalpuri Bandha / Ikat</h3>
+      <div class="weave-photos">
+        <figure><img src="images/sambalpuri-ikat.jpg" alt="Sambalpuri ikat saree in red, black and white"><figcaption>Sambalpuri ikat saree</figcaption></figure>
+        <figure><img src="images/sambalpuri-motif-closeup.jpg" alt="Close-up of Sambalpuri Shankha and Chakra motifs"><figcaption>Motif close-up</figcaption></figure>
+        <figure><img src="images/sambalpuri-weaving.jpg" alt="Weaver working at a pit loom on a Sambalpuri ikat warp"><figcaption>Weaver at the loom</figcaption></figure>
+      </div>
+      <details open>
+        <summary>Identity and introduction</summary>
+        <p>Sambalpuri Bandha is the ikat tradition of western Odisha, centred on Sambalpur and the nearby districts of Bargarh, Subarnapur and Bolangir. "Bandha" means tying: the threads are tied and dyed before weaving, so the pattern is created in the yarn, not on the finished cloth. Its look is recognised by softly feathered pattern edges and the way motifs seem to shimmer.</p>
+      </details>
+      <details>
+        <summary>History and cultural significance</summary>
+        <p>The tradition is associated with weaver communities of western Odisha, commonly the Bhulia and Meher communities [verify]. Sambalpuri cloth gained wide national recognition in the twentieth century and is now one of the state's best-known textiles. Sambalpuri Bandha is a registered Geographical Indication [verify registration details in the GI Registry].</p>
+      </details>
+      <details>
+        <summary>Materials</summary>
+        <p>Cotton and silk. Dyes were traditionally natural, and many weavers now use modern fast dyes; ask for dye details when buying. Cotton is breathable and suited to everyday wear, while silk gives a richer drape for occasions.</p>
+      </details>
+      <details>
+        <summary>Making process</summary>
+        <ol>
+          <li>Raw material: cotton or silk yarn is cleaned and degummed where needed.</li>
+          <li>Yarn preparation: yarn is wound into hanks and stretched on a frame, which is marked to match the design on graph paper.</li>
+          <li>Tie-resist: sections that must stay undyed are tightly bound with thread, often rubber or plastic today.</li>
+          <li>Dyeing: the bound hanks are dyed; further binding and re-dyeing creates extra colours.</li>
+          <li>Warp and weft preparation: dyed yarn is unbound and arranged so that each thread falls in the order of the pattern.</li>
+          <li>Loom set-up and weaving: the yarn is mounted on a handloom and woven; weavers adjust each pick so the pattern lines up.</li>
+          <li>Finishing: the cloth is trimmed, washed and checked.</li>
+        </ol>
+      </details>
+      <details>
+        <summary>Motifs and their meaning</summary>
+        <p>Common motifs include Shankha (conch), Chakra (wheel) and Phula (flower), together with animals and temple-inspired forms. Their religious associations are widely noted, but meanings differ by weaver and family, so mark as [verify] any symbolism not found in a cited source.</p>
+      </details>
+      <details>
+        <summary>Interesting facts</summary>
+        <ul>
+          <li>The pattern is created before weaving, so the dyer and the weaver must work together precisely.</li>
+          <li>A single saree may need many separate tying and dyeing steps, which is why complex designs take long to make.</li>
+          <li>Ikat can be done in the warp, the weft or both; many Sambalpuri pieces use warp or weft ikat, and double ikat is much rarer in Odisha [verify].</li>
+        </ul>
+      </details>
+      <details>
+        <summary>How to recognise it</summary>
+        <p>Look for blurred, feathery edges on motifs that appear on both sides of the cloth, and a plain-weave structure. A printed imitation will have crisp edges and a reverse side that looks paler or different.</p>
+      </details>
+    </article>
+
+    <!-- CHAPTER 2 -->
+    <article id="weave-pasapalli" class="weave-chapter" data-palette="sambalpuri">
+      <h3>Pasapalli</h3>
+      <div class="weave-photos">
+        <figure><img src="images/pasapalli.jpg" alt="Pasapalli saree with red and black checkerboard pattern"><figcaption>Pasapalli saree</figcaption></figure>
+        <figure><img src="images/pasapalli-closeup.jpg" alt="Close-up of a Pasapalli checkerboard border"><figcaption>Checkerboard close-up</figcaption></figure>
+        <figure><img src="images/pasapalli-loom.jpg" alt="Weaver preparing a Pasapalli warp on a loom"><figcaption>At the loom</figcaption></figure>
+      </div>
+      <details open>
+        <summary>Identity and introduction</summary>
+        <p>Pasapalli is the checkerboard-patterned weave of western Odisha, closely related to Sambalpuri ikat and woven in the same region. The name is linked to "pasa", the board game played with dice, whose square board inspires the pattern [verify etymology].</p>
+      </details>
+      <details>
+        <summary>History and cultural significance</summary>
+        <p>Pasapalli is usually described as part of the Sambalpuri family of weaves. It is popular as a saree and has also been adapted into menswear such as Nehru jackets. Check whether a separate GI registration exists before claiming one [verify].</p>
+      </details>
+      <details>
+        <summary>Materials and process</summary>
+        <p>Cotton and silk. The process follows the ikat steps described under Sambalpuri, with the yarn tied and dyed so that the colours form a grid of squares. How it differs: Pasapalli is defined by its geometric checks, while Sambalpuri Bandha is defined by a wider mix of motifs.</p>
+      </details>
+      <details>
+        <summary>Motifs and facts</summary>
+        <ul>
+          <li>The checkerboard is the signature pattern, often in contrasting colours such as red and black or red and white.</li>
+          <li>Pasapalli borders and pallus often add Sambalpuri-style motifs.</li>
+          <li>It shows how one weaving region can produce several named styles without them being separate techniques.</li>
+        </ul>
+      </details>
+    </article>
+
+    <!-- CHAPTER 3 -->
+    <article id="weave-bomkai" class="weave-chapter" data-palette="khandua">
+      <h3>Bomkai / Sonepuri</h3>
+      <div class="weave-photos">
+        <figure><img src="images/bomkai.jpg" alt="Bomkai saree with woven motifs and contrast border"><figcaption>Bomkai saree</figcaption></figure>
+        <figure><img src="images/bomkai-border-closeup.jpg" alt="Close-up of woven Bomkai border motifs"><figcaption>Border close-up</figcaption></figure>
+        <figure><img src="images/bomkai-weaver.jpg" alt="Weaver adding extra-weft motifs to a Bomkai saree"><figcaption>Weaver at work</figcaption></figure>
+      </div>
+      <details open>
+        <summary>Identity and introduction</summary>
+        <p>Bomkai takes its name from Bomkai village in Ganjam district, and a related style is woven at Sonepur in Subarnapur district. Unlike ikat, the motifs are woven in with extra weft threads, so they sit on the cloth as raised, embroidery-like designs.</p>
+      </details>
+      <details>
+        <summary>History, materials and process</summary>
+        <p>Cotton and silk are used. Extra-weft motifs are inserted by hand while weaving, either by weaving thicker thread into the ground cloth or by using a jala or jacquard-style attachment [verify technique by cluster]. Bomkai is a registered Geographical Indication [verify].</p>
+      </details>
+      <details>
+        <summary>Motifs and recognition</summary>
+        <p>Motifs are often temple-inspired, floral and geometric, concentrated on borders and pallus. To distinguish from ikat: look for raised woven motifs and check the reverse for floating threads; printed copies lack them.</p>
+      </details>
+    </article>
+
+    <!-- CHAPTER 4 -->
+    <article id="weave-khandua" class="weave-chapter" data-palette="khandua">
+      <h3>Khandua</h3>
+      <div class="weave-photos">
+        <figure><img src="images/khandua.jpg" alt="Khandua silk saree in maroon and gold with woven text border"><figcaption>Khandua silk saree</figcaption></figure>
+        <figure><img src="images/khandua-closeup.jpg" alt="Close-up of Khandua border with woven verses and motifs"><figcaption>Border close-up</figcaption></figure>
+        <figure><img src="images/khandua-weaver.jpg" alt="Weaver on a Khandua ikat loom"><figcaption>Weaver at work</figcaption></figure>
+      </div>
+      <details open>
+        <summary>Identity and introduction</summary>
+        <p>Khandua is a silk ikat tradition associated with the Cuttack and Puri belt, notably Nuapatna and Maniabandha, and with the Jagannath temple at Puri. It is woven in silk and is known for ikat borders and pallus.</p>
+      </details>
+      <details>
+        <summary>History, culture and process</summary>
+        <p>Khandua cloth is linked to Lord Jagannath, and verses from the Gita Govinda are traditionally associated with the woven borders of the temple cloth [verify exact textile and ritual use]. The process follows ikat steps: tying and dyeing silk yarn, setting the loom and weaving the pattern. Khandua is a registered Geographical Indication [verify].</p>
+      </details>
+      <details>
+        <summary>Facts and recognition</summary>
+        <ul>
+          <li>Typical colours are red, maroon, yellow and gold.</li>
+          <li>It differs from Sambalpuri by being silk-based and tied to the Cuttack-Puri region.</li>
+          <li>Because Nuapatna and Maniabandha are Khandua clusters, those chapters below should be read together with this one.</li>
+        </ul>
+      </details>
+    </article>
+
+    <!-- ===== INSERT PART 2 HERE: chapters 5 to 13 (Kotpad, Berhampuri Patta, Gopalpur Tussar, Nuapatna, Maniabandha, Dhalapathar, Habaspuri, Dongria textiles, other weaves). Use the same article structure, ids weave-kotpad, weave-berhampuri, weave-gopalpur, weave-nuapatna, weave-maniabandha, weave-dhalapathar, weave-habaspuri, weave-dongria, weave-other. ===== -->
+
+  </div>
+</section>
+
+<!-- ============ 7. THE ART OF MAKING ============ -->
+<section id="craftsmanship" class="craftsmanship section-emerald" aria-labelledby="craft-title">
+  <div class="section-inner">
+    <h2 id="craft-title">The Art of Making: From Thread to Textile</h2>
+    <p class="section-intro">If you have never seen a handloom, follow the cloth through ten stages.</p>
+    <ol id="process-steps" class="process-steps">
+      <li class="process-step"><figure><img src="images/process-01-fibre.jpg" alt="Cotton and silk fibres sorted for weaving"></figure><h3>Fibre selection</h3><p>Cotton, silk or Tussar is chosen for the final use of the cloth.</p></li>
+      <li class="process-step"><figure><img src="images/process-02-yarn.jpg" alt="Yarn being wound into hanks"></figure><h3>Yarn preparation</h3><p>Yarn is cleaned, sized and wound into hanks ready for dyeing.</p></li>
+      <li class="process-step"><figure><img src="images/process-03-dyeing.jpg" alt="Hanks of yarn drying after dyeing"></figure><h3>Traditional dyeing</h3><p>Yarn is dyed in baths of chosen colours. Natural dyes use plant and mineral sources; many workshops now use synthetic dyes.</p></li>
+      <li class="process-step"><figure><img src="images/process-04-tie-resist.jpg" alt="Yarn bound with thread for tie-resist dyeing"></figure><h3>Tie-resist techniques</h3><p>Sections of yarn are tightly bound before dyeing so they resist colour; this makes the pattern in ikat.</p></li>
+      <li class="process-step"><figure><img src="images/process-05-warp.jpg" alt="Warp threads stretched on a frame"></figure><h3>Warp preparation</h3><p>Lengthwise threads are measured, arranged and mounted. Warp ikat patterns are tied into these threads.</p></li>
+      <li class="process-step"><figure><img src="images/process-06-weft.jpg" alt="Weft yarn wound on bobbins for the shuttle"></figure><h3>Weft preparation</h3><p>Crosswise threads are wound on bobbins. In weft ikat, the pattern is tied into these threads.</p></li>
+      <li class="process-step"><figure><img src="images/process-07-loom-setting.jpg" alt="Loom being set up with warp threads"></figure><h3>Loom setting</h3><p>Warp threads are drawn through the heddles and reed and tensioned on the loom.</p></li>
+      <li class="process-step"><figure><img src="images/loom-process.jpg" alt="Weaver passing a shuttle through the warp on a handloom"></figure><h3>Weaving</h3><p>The weaver passes the shuttle through the warp, beating each pick into place. Shuttle weaving on a handloom gives each piece small natural variations.</p></li>
+      <li class="process-step"><figure><img src="images/process-09-motifs.jpg" alt="Woven motif taking shape on cloth"></figure><h3>Motif development</h3><p>Motifs are created by ikat dyeing, by extra weft, or by jacquard and dobby attachments.</p></li>
+      <li class="process-step"><figure><img src="images/process-10-finishing.jpg" alt="Finished saree being inspected"></figure><h3>Finishing and inspection</h3><p>Loose threads are trimmed, the cloth is washed and checked for faults.</p></li>
+    </ol>
+    <div id="technique-compare" class="technique-compare">
+      <h3>Understanding the terms</h3>
+      <dl>
+        <dt>Warp ikat</dt><dd>The tied-and-dyed pattern is in the lengthwise threads.</dd>
+        <dt>Weft ikat</dt><dd>The pattern is in the crosswise threads.</dd>
+        <dt>Double ikat</dt><dd>Both warp and weft are tied and dyed, and must align exactly during weaving.</dd>
+        <dt>Handwoven vs printed</dt><dd>In handwoven cloth the pattern is part of the structure and visible on both sides; in printed cloth it is only on the surface.</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8. BEYOND TEXTILES ============ -->
+<section id="crafts" class="crafts section-terracotta" aria-labelledby="crafts-title">
+  <div class="section-inner">
+    <h2 id="crafts-title">Beyond Textiles: Odisha's Craft Heritage</h2>
+    <p class="section-intro">These are handicrafts, not handloom textiles. Details below are summaries; each should be checked against the sources listed [verify].</p>
+    <article id="craft-pattachitra" class="craft-card"><figure><img src="images/pattachitra.jpg" alt="Pattachitra painting on prepared cloth"></figure><h3>Pattachitra</h3><p>Origin: Puri and Raghurajpur area, linked to the Jagannath tradition. Materials: cloth prepared with a gum and chalk coating, natural mineral and vegetable colours. Process: outlines are drawn first, then colours filled and borders added. Significance: tells stories from Hindu mythology and local temple tradition.</p></article>
+    <article id="craft-talapatra" class="craft-card"><figure><img src="images/tala-patra.jpg" alt="Palm-leaf engraving with fine incised lines"></figure><h3>Tala Patra Chitra (palm-leaf engraving)</h3><p>Origin: Odisha's palm-leaf manuscript tradition. Materials: dried palm leaf and an iron stylus. Process: lines are incised, then rubbed with a dark pigment so they show. Significance: carries manuscripts and illustrated scenes.</p></article>
+    <article id="craft-pipili" class="craft-card"><figure><img src="images/pipili-applique.jpg" alt="Pipili applique canopy with colourful cut-out patterns"></figure><h3>Pipili applique</h3><p>Origin: Pipili near Puri. Materials: coloured cloth pieces stitched onto a base. Process: shapes are cut and sewn onto the base cloth. Significance: used in temple umbrellas, canopies and decorative items.</p></article>
+    <article id="craft-tarakasi" class="craft-card"><figure><img src="images/tarakasi.jpg" alt="Cuttack Tarakasi silver filigree jewellery"></figure><h3>Cuttack Tarakasi (silver filigree)</h3><p>Origin: Cuttack. Materials: fine silver wire. Process: wire is drawn, twisted and shaped into lace-like patterns. Significance: Cuttack's best-known metal craft.</p></article>
+    <article id="craft-saura" class="craft-card"><figure><img src="images/saura-art.jpg" alt="Saura tribal wall painting with white linear figures"></figure><h3>Saura tribal painting</h3><p>Origin: the Saura community of southern Odisha. Materials: natural pigments on a prepared wall surface. Process: white geometric figures are painted on a coloured ground. Significance: ritual art made to honour deities and ancestors [verify].</p></article>
+    <article id="craft-dhokra" class="craft-card"><figure><img src="images/dhokra.jpg" alt="Dhokra brass figurine cast by the lost-wax method"></figure><h3>Dhokra metal craft</h3><p>Origin: tribal communities of Odisha and other states. Materials: brass or bell metal. Process: lost-wax casting, where a wax model is covered in clay and replaced by molten metal. Significance: figures and ritual objects.</p></article>
+    <article id="craft-other" class="craft-card"><h3>Other crafts</h3><p>[Add other crafts such as horn work, stone carving and terracotta after checking sources.]</p></article>
+  </div>
+</section>
+
+<!-- ============ 9. GI ============ -->
+<section id="gi" class="gi section-ivory" aria-labelledby="gi-title">
+  <div class="section-inner">
+    <h2 id="gi-title">GI Recognition and Authenticity</h2>
+    <p>A Geographical Indication (GI) tag identifies a product as coming from a specific region, with qualities linked to that origin. It protects the regional name from misuse and helps artisan communities earn from their reputation. Not every Odisha textile or craft has a GI tag.</p>
+    <p>The Handloom Mark, a separate certification, indicates a product is handwoven. Handloom differs from imitation in that its pattern is woven into the cloth, it has natural small irregularities, and powerloom or printed copies mimic the look without the structure.</p>
+    <table id="gi-table" class="gi-table">
+      <caption>Odisha textiles and crafts: GI status to verify in the GI Registry before publishing</caption>
+      <thead><tr><th scope="col">Textile or craft</th><th scope="col">GI status</th><th scope="col">Source and year</th></tr></thead>
+      <tbody>
+        <tr><td>Sambalpuri Bandha</td><td>[verify]</td><td>[add]</td></tr>
+        <tr><td>Bomkai</td><td>[verify]</td><td>[add]</td></tr>
+        <tr><td>Khandua</td><td>[verify]</td><td>[add]</td></tr>
+        <tr><td>Pasapalli</td><td>[verify]</td><td>[add]</td></tr>
+        <tr><td>Kotpad</td><td>[verify]</td><td>[add]</td></tr>
+        <tr><td>Pattachitra and other crafts</td><td>[verify]</td><td>[add]</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============ 10. GLOBAL REACH ============ -->
+<section id="global-reach" class="global section-indigo" aria-labelledby="global-title">
+  <div class="section-inner">
+    <h2 id="global-title">From Odisha to the World: Exports and Global Reach</h2>
+    <p>India's handloom and textile exports are supported by trade bodies and government agencies. This website separates national figures from Odisha-specific figures, and adds numbers only with a source and a year [verify]. Glorissa welcomes retail, wholesale and international enquiries; it does not claim specific export destinations or volumes.</p>
+    <ol id="supply-chain" class="supply-chain" aria-label="Supply chain">
+      <li>Artisan / Weaver</li>
+      <li>Textile Business</li>
+      <li>Quality and Authentication</li>
+      <li>Packaging</li>
+      <li>Export / Distribution</li>
+      <li>International Customer</li>
+    </ol>
+    <article class="global-topic" id="export-ecosystem"><h3>India's export ecosystem and Odisha's opportunity</h3><p>Handloom products reach buyers through exhibitions, wholesale traders, online platforms and export houses. Odisha's distinctive weaves, such as ikat, give it a recognisable story in global markets. [Add dated statistics from the Ministry of Textiles or HEPC.]</p></article>
+    <article class="global-topic" id="export-quality"><h3>Quality, authentication, packaging and logistics</h3><p>Buyers expect consistent quality, proof of authenticity such as the Handloom Mark, protective packaging and reliable shipping and customs documents.</p></article>
+    <article class="global-topic" id="export-trends"><h3>Sustainable fashion, demand, challenges and opportunities</h3><p>Handloom suits buyers seeking low-energy, handmade cloth. Challenges include competition from powerloom imitations, small-scale production and logistics costs; opportunities include direct online sales and certification.</p></article>
+    <aside id="institutions" class="institutions"><h3>Institutions</h3><ul>
+      <li>Handloom Export Promotion Council</li><li>Export Promotion Council for Handicrafts</li><li>Development Commissioner (Handlooms)</li><li>Ministry of Textiles</li><li>Odisha Government's Handlooms, Textiles and Handicrafts Department</li></ul></aside>
+  </div>
+</section>
+
+<!-- ============ 11. GALLERY ============ -->
+<section id="gallery" class="gallery section-black" aria-labelledby="gallery-title">
+  <div class="section-inner">
+    <h2 id="gallery-title">Gallery: A Visual Journey Through Odisha</h2>
+    <div id="gallery-filters" class="filter-group" role="group" aria-label="Filter gallery">
+      <button type="button" class="gallery-filter is-active" data-gallery-filter="all">All</button>
+      <button type="button" class="gallery-filter" data-gallery-filter="sambalpuri">Sambalpuri</button>
+      <button type="button" class="gallery-filter" data-gallery-filter="pasapalli">Pasapalli</button>
+      <button type="button" class="gallery-filter" data-gallery-filter="bomkai">Bomkai</button>
+      <button type="button" class="gallery-filter" data-gallery-filter="khandua">Khandua</button>
+      <button type="button" class="gallery-filter" data-gallery-filter="kotpad">Kotpad</button>
+      <button type="button" class="gallery-filter" data-gallery-filter="tussar">Tussar</button>
+      <button type="button" class="gallery-filter" data-gallery-filter="borders">Borders</button>
+      <button type="button" class="gallery-filter" data-gallery-filter="looms">Looms and weaving</button>
+      <button type="button" class="gallery-filter" data-gallery-filter="artisans">Artisans</button>
+      <button type="button" class="gallery-filter" data-gallery-filter="pattachitra">Pattachitra</button>
+      <button type="button" class="gallery-filter" data-gallery-filter="crafts">Handicrafts</button>
+      <button type="button" class="gallery-filter" data-gallery-filter="boutique">Glorissa boutique</button>
+    </div>
+    <div id="gallery-grid" class="gallery-grid">
+      <figure class="gallery-item" data-gallery-category="sambalpuri"><a href="images/sambalpuri-ikat.jpg" class="gallery-link"><img src="images/sambalpuri-ikat.jpg" alt="Sambalpuri ikat saree"></a><figcaption>Sambalpuri ikat</figcaption></figure>
+      <figure class="gallery-item" data-gallery-category="pasapalli"><a href="images/pasapalli.jpg" class="gallery-link"><img src="images/pasapalli.jpg" alt="Pasapalli checkerboard saree"></a><figcaption>Pasapalli checks</figcaption></figure>
+      <figure class="gallery-item" data-gallery-category="bomkai"><a href="images/bomkai.jpg" class="gallery-link"><img src="images/bomkai.jpg" alt="Bomkai saree"></a><figcaption>Bomkai motifs</figcaption></figure>
+      <figure class="gallery-item" data-gallery-category="khandua"><a href="images/khandua.jpg" class="gallery-link"><img src="images/khandua.jpg" alt="Khandua silk saree"></a><figcaption>Khandua silk</figcaption></figure>
+      <figure class="gallery-item" data-gallery-category="kotpad"><a href="images/kotpad.jpg" class="gallery-link"><img src="images/kotpad.jpg" alt="Kotpad handloom cloth in earthy dyes"></a><figcaption>Kotpad cloth</figcaption></figure>
+      <figure class="gallery-item" data-gallery-category="tussar"><a href="images/gopalpur-tussar.jpg" class="gallery-link"><img src="images/gopalpur-tussar.jpg" alt="Gopalpur Tussar silk saree"></a><figcaption>Gopalpur Tussar</figcaption></figure>
+      <figure class="gallery-item" data-gallery-category="borders"><a href="images/textile-borders.jpg" class="gallery-link"><img src="images/textile-borders.jpg" alt="Collection of traditional Odisha textile borders"></a><figcaption>Traditional borders</figcaption></figure>
+      <figure class="gallery-item" data-gallery-category="looms"><a href="images/loom-process.jpg" class="gallery-link"><img src="images/loom-process.jpg" alt="Handloom with warp threads in a weaver's home"></a><figcaption>Loom and warp</figcaption></figure>
+      <figure class="gallery-item" data-gallery-category="artisans"><a href="images/artisan-weaving.jpg" class="gallery-link"><img src="images/artisan-weaving.jpg" alt="Artisan weaving at a handloom"></a><figcaption>Artisan at work</figcaption></figure>
+      <figure class="gallery-item" data-gallery-category="pattachitra"><a href="images/pattachitra.jpg" class="gallery-link"><img src="images/pattachitra.jpg" alt="Pattachitra painting"></a><figcaption>Pattachitra</figcaption></figure>
+      <figure class="gallery-item" data-gallery-category="crafts"><a href="images/dhokra.jpg" class="gallery-link"><img src="images/dhokra.jpg" alt="Dhokra metal figure"></a><figcaption>Dhokra</figcaption></figure>
+      <figure class="gallery-item" data-gallery-category="boutique"><a href="images/glorissa-interior.jpg" class="gallery-link"><img src="images/glorissa-interior.jpg" alt="Glorissa boutique interior"></a><figcaption>Glorissa boutique</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<dialog id="lightbox" class="lightbox" aria-label="Image viewer">
+  <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close image viewer">Close</button>
+  <button type="button" id="lightbox-prev" class="lightbox-prev" aria-label="Previous image">Previous</button>
+  <figure class="lightbox-figure"><img id="lightbox-img" src="" alt=""><figcaption id="lightbox-caption"></figcaption></figure>
+  <button type="button" id="lightbox-next" class="lightbox-next" aria-label="Next image">Next</button>
+</dialog>
+
+<!-- ============ 12. INQUIRY FORM ============ -->
+<section id="inquiry" class="inquiry section-maroon" aria-labelledby="inquiry-title">
+  <div class="section-inner">
+    <h2 id="inquiry-title">Custom Order and Enquiry</h2>
+    <p>Tell us what you are looking for. This form needs a working backend or form service before it can send anything; until it is connected, use WhatsApp or the phone number below.</p>
+    <form id="inquiry-form" class="inquiry-form" novalidate>
+      <label for="inq-name">Name</label><input type="text" id="inq-name" name="name" autocomplete="name" required>
+      <label for="inq-phone">Phone number</label><input type="tel" id="inq-phone" name="phone" autocomplete="tel" required>
+      <label for="inq-email">Email</label><input type="email" id="inq-email" name="email" autocomplete="email">
+      <label for="inq-interest">Product interest</label>
+      <select id="inq-interest" name="interest">
+        <option value="">Choose an interest</option>
+        <option>Odisha heritage weaves</option><option>Silk sarees</option><option>Cotton sarees</option><option>Pattachitra</option>
+        <option>Fabrics and dupattas</option><option>Men's ethnic wear</option><option>Suit sets and dress materials</option>
+        <option>Handicrafts</option><option>Wholesale enquiry</option><option>International / export enquiry</option>
+      </select>
+      <label for="inq-quantity">Quantity or enquiry details</label><textarea id="inq-quantity" name="quantity" rows="3"></textarea>
+      <label for="inq-message">Message</label><textarea id="inq-message" name="message" rows="5"></textarea>
+      <button type="submit" id="inquiry-submit" class="btn btn-primary">Send enquiry</button>
+      <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<aside id="inquiry-drawer" class="inquiry-drawer" aria-label="Inquiry bag" hidden>
+  <h2>Your inquiry bag</h2>
+  <button type="button" id="inquiry-drawer-close" class="drawer-close" aria-label="Close inquiry bag">Close</button>
+  <ul id="inquiry-list" class="inquiry-list"></ul>
+  <p id="inquiry-empty" class="empty-state">Your inquiry bag is empty. Add pieces from the collections.</p>
+  <a href="#inquiry" id="inquiry-checkout" class="btn btn-primary">Continue to enquiry form</a>
+</aside>
+
+<!-- ============ 13. CONTACT ============ -->
+<section id="contact" class="contact section-emerald" aria-labelledby="contact-title">
+  <div class="section-inner">
+    <h2 id="contact-title">Contact and Boutique</h2>
+    <p>Visit us in Bhubaneswar, or enquire online for pan-India shipping, wholesale or export.</p>
+    <address id="contact-details" class="contact-details">
+      <p><strong>GLORISSA</strong> (Truly Odisha)</p>
+      <p>555, Saheed Nagar, opposite D'Decor, Bhubaneswar, Odisha – 751007, India</p>
+      <p>Hours: daily, 11:00 AM to 8:30 PM</p>
+      <p>Phone and WhatsApp: <a href="tel:+918847834563">+91 88478 34563</a></p>
+      <p class="optional-contact">Additional contact (optional, editable): <a href="tel:+916370700513">+91 63707 00513</a></p>
+      <p>Instagram: <a href="https://www.instagram.com/glorissa.handlooms/" id="instagram-link">@glorissa.handlooms</a> [editable]</p>
+      <p>Facebook: <a href="#" id="facebook-link">[Add Facebook page link]</a></p>
+    </address>
+    <div id="map-embed" class="map-embed" role="img" aria-label="Map placeholder for the Glorissa boutique location">[Map embed placeholder: add an embedded map for the Saheed Nagar address here.]</div>
+  </div>
+</section>
+
+<!-- ============ SOURCES ============ -->
+<section id="sources" class="sources section-ivory" aria-labelledby="sources-title">
+  <div class="section-inner">
+    <h2 id="sources-title">Research Sources</h2>
+    <p>Check each claim marked [verify] against these before submission, and add the page and year consulted.</p>
+    <ul>
+      <li>Ministry of Textiles, Government of India (handloom pages and census reports)</li>
+      <li>Handlooms, Textiles and Handicrafts Department, Government of Odisha</li>
+      <li>Development Commissioner (Handlooms)</li>
+      <li>Boyanika, Odisha State Handloom Weavers' Co-operative Society</li>
+      <li>Geographical Indications Registry of India</li>
+      <li>Handloom Export Promotion Council and Export Promotion Council for Handicrafts</li>
+      <li>[Add academic papers and cultural institution sources]</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ 14. FOOTER ============ -->
+<footer id="site-footer" class="site-footer">
+  <div class="footer-brand"><p class="brand-name">GLORISSA</p><p class="brand-tagline">Truly Odisha</p></div>
+  <nav aria-label="Footer navigation"><ul class="footer-nav">
+    <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#collections">Collections</a></li><li><a href="#heritage">Odisha Heritage</a></li>
+    <li><a href="#craftsmanship">Craftsmanship</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#global-reach">Global Reach</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+  <p><a href="https://www.instagram.com/glorissa.handlooms/">Instagram: @glorissa.handlooms</a></p>
+  <p>555, Saheed Nagar, Bhubaneswar 751007 | <a href="tel:+918847834563">+91 88478 34563</a></p>
+  <p class="footer-statement">Every handloom carries the hands, patience and memory of Odisha's weavers.</p>
+  <p class="copyright">&copy; 2026 Glorissa. All rights reserved. Student web development project.</p>
+</footer>
+
+<button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">Top</button>
+
+<link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</body>
+</html>
